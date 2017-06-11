@@ -1,8 +1,8 @@
 In a project that is initialized the Extension will give you the option to refactor strings whenever the cursor is inside a string - ie text inside two quotes.
 
 ## So what does it do?
-In the refactor it will:
-* Replaced the string with the Localizer.Format call that has the next tag injected
+In the refactor it did this:
+* Replaced the string under the cursor with the Localizer.Format call that has the next tag injected
 * Made sure that the usings statement is in the top of the file
 * Added comment to the end of the line to say what the tag equals do you can still search your code for the text
 * Written the key/values to the cfg files as configured
